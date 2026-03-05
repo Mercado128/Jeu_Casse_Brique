@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jeu de casse-briques</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <h1>Jeu de casse-briques</h1>
+
+        <div class="hud">
+          <div class="hud__item">Score : <span id="score">0</span></div>
+          <div class="hud__item">Vies : <span id="lives">3</span></div>
+          <div class="hud__item">Niveau : <span id="level">1</span></div>
+        </div>
+
+        <div class="controls">
+          <button id="btnStart" class="btn">Démarrer</button>
+          <button id="btnPause" class="btn" disabled>Pause</button>
+          <button id="btnRestart" class="btn">Recommencer</button>
+        </div>
+
+        <p class="hint">
+          Contrôles : souris (ou flèches gauche/droite). Espace = pause.
+        </p>
+      </header>
+
+      <section class="stage">
+        <canvas id="game" width="900" height="560" aria-label="Canvas du jeu"></canvas>
+
+        <div id="overlay" class="overlay">
+          <div class="overlay__card">
+            <h2 id="overlayTitle">Casse-briques</h2>
+            <p id="overlayText">
+              Clique sur “Démarrer” pour lancer la partie.
+            </p>
+            <div class="overlay__actions">
+              <button id="btnOverlayStart" class="btn btn--primary">Démarrer</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
